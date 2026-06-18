@@ -1,50 +1,139 @@
-# Project 3: Customer Segmentation
+# Customer Segmentation using PCA & K-Means Clustering
 
-## Objective
-Use unsupervised learning to discover hidden customer groups in retail marketing data, reduce dimensionality with PCA, prove an optimal K-Means cluster count, and translate clusters into business personas.
+## Overview
+
+This project applies Unsupervised Machine Learning techniques to segment customers based on their demographic information, purchasing behavior, and campaign interactions.
+
+The objective is to identify meaningful customer groups that can help businesses design targeted marketing strategies and improve customer engagement.
+
+---
 
 ## Dataset
-- Source file: `C:\Users\karan\Desktop\Decode_labs\project 3\marketing_campaign.csv`
-- Raw rows: 2,240
-- Modeled rows after cleaning: 2,236
-- Missing `Income` values imputed: 24
-- Outlier rows removed: 4
 
-## Methodology
-1. Parsed dates and engineered customer age, tenure, total spend, purchases, channel shares, children count, spend per purchase, and campaign acceptances.
-2. Imputed missing income with the dataset median and removed unrealistic age/income outliers.
-3. Standardized numeric and encoded categorical features.
-4. Reduced feature space with PCA using SVD.
-5. Tested K-Means for K=2 through K=8 and compared inertia plus silhouette score.
-6. Selected K=4 and translated clusters into personas.
+The dataset contains customer information such as:
 
-## Model Selection
-| K | Inertia   | Silhouette |
-| - | --------- | ---------- |
-| 2 | 14,568.37 | 0.455      |
-| 3 | 10,694.51 | 0.379      |
-| 4 | 9,266.30  | 0.311      |
-| 5 | 8,161.02  | 0.292      |
-| 6 | 7,158.98  | 0.299      |
-| 7 | 6,494.50  | 0.296      |
-| 8 | 5,879.79  | 0.300      |
+* Income
+* Education
+* Marital Status
+* Product Spending
+* Purchase History
+* Campaign Responses
+* Website Visits
+* Customer Recency
 
-PCA variance explained by PC1-PC2: 37.7%.
-PCA variance explained by PC1-PC3: 43.6%.
+Total Records: **2,240 Customers**
 
-## Persona Summary
-| Persona                     | Customers | Share | Avg_Income | Avg_Total_Spend | Response_Rate |
-| --------------------------- | --------- | ----- | ---------- | --------------- | ------------- |
-| Premium Loyalists           | 470       | 21.0% | $77,221    | $1,434          | 26.4%         |
-| Affluent Omnichannel Buyers | 462       | 20.7% | $64,490    | $987            | 18.6%         |
-| Deal-Driven Families        | 430       | 19.2% | $44,684    | $358            | 18.4%         |
-| Low-Value Browsers          | 874       | 39.1% | $35,313    | $82             | 5.1%          |
+---
 
-## Files
-- `Project_3_Customer_Segmentation.ipynb`: notebook-style project walkthrough.
-- `Project_3_Customer_Segmentation_Report.pdf`: concise presentation report.
-- `analysis_pipeline.py`: runnable source code that rebuilds the project outputs.
-- `clustered_customers.csv`: cleaned customer data with cluster and persona assignments.
-- `model_selection_metrics.csv`: K-Means inertia and silhouette scores.
-- `persona_summary.csv`: persona-level business summary.
-- `charts/`: visual outputs used in the notebook and report.
+## Project Workflow
+
+### 1. Data Cleaning
+
+* Handled missing values
+* Removed unrealistic outliers
+* Processed date features
+* Created customer behavior metrics
+
+### 2. Feature Engineering
+
+Generated important features including:
+
+* Age
+* Total Spend
+* Total Purchases
+* Spend Per Purchase
+* Customer Tenure
+* Campaign Acceptances
+* Purchase Channel Shares
+
+### 3. Dimensionality Reduction
+
+Applied **Principal Component Analysis (PCA)** to reduce feature dimensionality while preserving maximum variance.
+
+### 4. Customer Segmentation
+
+Implemented **K-Means Clustering** and evaluated multiple values of K using:
+
+* Elbow Method
+* Silhouette Score
+
+Selected Optimal Clusters: **K = 4**
+
+### 5. Persona Creation
+
+Translated clusters into business-friendly customer personas.
+
+---
+
+## Customer Personas
+
+### Premium Loyalists
+
+* High income customers
+* Highest spending behavior
+* Strong campaign response
+* Valuable long-term customers
+
+### Affluent Omnichannel Buyers
+
+* Purchase across multiple channels
+* Moderate to high spending
+* Strong engagement
+
+### Deal-Driven Families
+
+* Family-oriented customers
+* Sensitive to discounts and offers
+* Respond well to promotions
+
+### Low-Value Browsers
+
+* Low spending behavior
+* Frequent browsing activity
+* Low campaign engagement
+
+---
+
+## Results
+
+* Customers Analyzed: **2,240**
+* Customers Modeled: **2,236**
+* Customer Segments Identified: **4**
+* PCA Variance Explained (First 3 Components): **43.6%**
+
+Key Outcome:
+The project successfully identified distinct customer groups and generated actionable marketing insights for business decision-making.
+
+---
+
+## Technologies Used
+
+* Python
+* Pandas
+* NumPy
+* PCA
+* K-Means Clustering
+* Data Analysis
+* Data Visualization
+
+---
+
+## Generated Outputs
+
+* clustered_customers.csv
+* persona_summary.csv
+* model_selection_metrics.csv
+* pca_explained_variance.csv
+* run_summary.json
+* Project_3_Customer_Segmentation_Report.pdf
+* charts/
+
+---
+
+## Author
+
+**Karan Kumar**
+
+B.Tech CSE (AI & ML)
+
+Aspiring Data Scientist & Machine Learning Enthusiast
