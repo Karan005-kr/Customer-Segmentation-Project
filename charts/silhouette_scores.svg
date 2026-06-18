@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="400.0" y="32" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700">Silhouette Score by K</text>
+<line x1="80" y1="430" x2="760" y2="430" stroke="#555"/>
+<line x1="80" y1="60" x2="80" y2="430" stroke="#555"/>
+<polyline points="80.0,85.5 193.3,234.5 306.7,367.4 420.0,404.5 533.3,392.0 646.7,396.4 760.0,388.3" fill="none" stroke="#2ca02c" stroke-width="3"/>
+<circle cx="80.0" cy="85.5" r="5" fill="#2ca02c"><title>K=2, Silhouette=0.455</title></circle>
+<circle cx="193.3" cy="234.5" r="5" fill="#2ca02c"><title>K=3, Silhouette=0.379</title></circle>
+<circle cx="306.7" cy="367.4" r="5" fill="#2ca02c"><title>K=4, Silhouette=0.311</title></circle>
+<circle cx="420.0" cy="404.5" r="5" fill="#2ca02c"><title>K=5, Silhouette=0.292</title></circle>
+<circle cx="533.3" cy="392.0" r="5" fill="#2ca02c"><title>K=6, Silhouette=0.299</title></circle>
+<circle cx="646.7" cy="396.4" r="5" fill="#2ca02c"><title>K=7, Silhouette=0.296</title></circle>
+<circle cx="760.0" cy="388.3" r="5" fill="#2ca02c"><title>K=8, Silhouette=0.300</title></circle>
+<text x="80.0" y="465" text-anchor="middle" font-size="12">2</text>
+<text x="193.3" y="465" text-anchor="middle" font-size="12">3</text>
+<text x="306.7" y="465" text-anchor="middle" font-size="12">4</text>
+<text x="420.0" y="465" text-anchor="middle" font-size="12">5</text>
+<text x="533.3" y="465" text-anchor="middle" font-size="12">6</text>
+<text x="646.7" y="465" text-anchor="middle" font-size="12">7</text>
+<text x="760.0" y="465" text-anchor="middle" font-size="12">8</text>
+<text x="400.0" y="490" text-anchor="middle" font-family="Arial" font-size="14">Number of clusters (K)</text>
+<text x="20" y="250.0" transform="rotate(-90 20,250.0)" text-anchor="middle" font-family="Arial" font-size="14">Silhouette</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="400.0" y="32" text-anchor="middle" font-family="Arial" font-size="22" font-weight="700">Elbow Method: K-Means Inertia</text>
+<line x1="80" y1="430" x2="760" y2="430" stroke="#555"/>
+<line x1="80" y1="60" x2="80" y2="430" stroke="#555"/>
+<polyline points="80.0,85.5 193.3,227.7 306.7,280.2 420.0,320.7 533.3,357.5 646.7,381.9 760.0,404.5" fill="none" stroke="#1f77b4" stroke-width="3"/>
+<circle cx="80.0" cy="85.5" r="5" fill="#1f77b4"><title>K=2, Inertia=14568.372</title></circle>
+<circle cx="193.3" cy="227.7" r="5" fill="#1f77b4"><title>K=3, Inertia=10694.511</title></circle>
+<circle cx="306.7" cy="280.2" r="5" fill="#1f77b4"><title>K=4, Inertia=9266.298</title></circle>
+<circle cx="420.0" cy="320.7" r="5" fill="#1f77b4"><title>K=5, Inertia=8161.023</title></circle>
+<circle cx="533.3" cy="357.5" r="5" fill="#1f77b4"><title>K=6, Inertia=7158.976</title></circle>
+<circle cx="646.7" cy="381.9" r="5" fill="#1f77b4"><title>K=7, Inertia=6494.496</title></circle>
+<circle cx="760.0" cy="404.5" r="5" fill="#1f77b4"><title>K=8, Inertia=5879.790</title></circle>
+<text x="80.0" y="465" text-anchor="middle" font-size="12">2</text>
+<text x="193.3" y="465" text-anchor="middle" font-size="12">3</text>
+<text x="306.7" y="465" text-anchor="middle" font-size="12">4</text>
+<text x="420.0" y="465" text-anchor="middle" font-size="12">5</text>
+<text x="533.3" y="465" text-anchor="middle" font-size="12">6</text>
+<text x="646.7" y="465" text-anchor="middle" font-size="12">7</text>
+<text x="760.0" y="465" text-anchor="middle" font-size="12">8</text>
+<text x="400.0" y="490" text-anchor="middle" font-family="Arial" font-size="14">Number of clusters (K)</text>
+<text x="20" y="250.0" transform="rotate(-90 20,250.0)" text-anchor="middle" font-family="Arial" font-size="14">Inertia</text>
+</svg>

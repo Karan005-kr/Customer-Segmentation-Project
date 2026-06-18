@@ -1,0 +1,133 @@
+{
+  "output_dir": "C:\\Users\\karan\\Desktop\\Decode_labs\\project 3",
+  "chosen_k": 4,
+  "notes": {
+    "raw_rows": 2240,
+    "modeled_rows": 2236,
+    "removed_outliers": 4,
+    "missing_income_imputed": 24,
+    "income_median_used": 51381.5,
+    "feature_count": 31
+  },
+  "model_selection": [
+    {
+      "K": 2,
+      "Inertia": 14568.3719,
+      "Silhouette": 0.4552
+    },
+    {
+      "K": 3,
+      "Inertia": 10694.5113,
+      "Silhouette": 0.3791
+    },
+    {
+      "K": 4,
+      "Inertia": 9266.2975,
+      "Silhouette": 0.3112
+    },
+    {
+      "K": 5,
+      "Inertia": 8161.0231,
+      "Silhouette": 0.2922
+    },
+    {
+      "K": 6,
+      "Inertia": 7158.9764,
+      "Silhouette": 0.2986
+    },
+    {
+      "K": 7,
+      "Inertia": 6494.4959,
+      "Silhouette": 0.2964
+    },
+    {
+      "K": 8,
+      "Inertia": 5879.7896,
+      "Silhouette": 0.3005
+    }
+  ],
+  "personas": [
+    {
+      "Cluster": 0,
+      "Customers": 470,
+      "Avg_Income": 77220.6468,
+      "Avg_Age": 57.1191,
+      "Avg_Children": 0.1553,
+      "Avg_Recency": 50.3106,
+      "Avg_Total_Spend": 1433.7766,
+      "Avg_Total_Purchases": 20.8574,
+      "Avg_Spend_Per_Purchase": 74.6391,
+      "Avg_Web_Visits": 2.4383,
+      "Avg_Deals": 1.2298,
+      "Avg_Web_Purchases": 4.6702,
+      "Avg_Catalog_Purchases": 6.2936,
+      "Avg_Store_Purchases": 8.6638,
+      "Avg_Campaign_Acceptances": 0.7191,
+      "Response_Rate": 0.2638,
+      "Share": 0.2102,
+      "Persona": "Premium Loyalists"
+    },
+    {
+      "Cluster": 2,
+      "Customers": 462,
+      "Avg_Income": 64489.6169,
+      "Avg_Age": 60.9156,
+      "Avg_Children": 0.8896,
+      "Avg_Recency": 48.5022,
+      "Avg_Total_Spend": 986.961,
+      "Avg_Total_Purchases": 22.1732,
+      "Avg_Spend_Per_Purchase": 45.9078,
+      "Avg_Web_Visits": 5.0671,
+      "Avg_Deals": 2.8766,
+      "Avg_Web_Purchases": 6.645,
+      "Avg_Catalog_Purchases": 4.2424,
+      "Avg_Store_Purchases": 8.4091,
+      "Avg_Campaign_Acceptances": 0.4113,
+      "Response_Rate": 0.1861,
+      "Share": 0.2066,
+      "Persona": "Affluent Omnichannel Buyers"
+    },
+    {
+      "Cluster": 3,
+      "Customers": 430,
+      "Avg_Income": 44684.3698,
+      "Avg_Age": 57.8372,
+      "Avg_Children": 1.3512,
+      "Avg_Recency": 47.7047,
+      "Avg_Total_Spend": 357.7488,
+      "Avg_Total_Purchases": 16.1535,
+      "Avg_Spend_Per_Purchase": 21.1184,
+      "Avg_Web_Visits": 7.2093,
+      "Avg_Deals": 4.1977,
+      "Avg_Web_Purchases": 5.4442,
+      "Avg_Catalog_Purchases": 1.5186,
+      "Avg_Store_Purchases": 4.993,
+      "Avg_Campaign_Acceptances": 0.1814,
+      "Response_Rate": 0.1837,
+      "Share": 0.1923,
+      "Persona": "Deal-Driven Families"
+    },
+    {
+      "Cluster": 1,
+      "Customers": 874,
+      "Avg_Income": 35313.3398,
+      "Avg_Age": 54.7151,
+      "Avg_Children": 1.214,
+      "Avg_Recency": 49.4931,
+      "Avg_Total_Spend": 81.5824,
+      "Avg_Total_Purchases": 7.1648,
+      "Avg_Spend_Per_Purchase": 10.311,
+      "Avg_Web_Visits": 6.0709,
+      "Avg_Deals": 1.7037,
+      "Avg_Web_Purchases": 1.7551,
+      "Avg_Catalog_Purchases": 0.4394,
+      "Avg_Store_Purchases": 3.2666,
+      "Avg_Campaign_Acceptances": 0.0686,
+      "Response_Rate": 0.0515,
+      "Share": 0.3909,
+      "Persona": "Low-Value Browsers"
+    }
+  ],
+  "pca_2d_variance": 0.3768343458164329,
+  "pca_3d_variance": 0.4359447963506191
+}
